@@ -1,0 +1,687 @@
+fa = "yoku1255"
+
+[[cs]]
+fr = "Proto-Yokuts"
+to = "General Yokuts"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = [
+    "iː",
+    "ɨː",
+    "uː",
+]
+af = [
+    "eː",
+    "əː",
+    "oː",
+]
+en = ""
+no = [
+    "occur)",
+    "not",
+    "did",
+    "sometimes",
+    "change",
+    "(this",
+]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = [
+    "eː",
+    "əː",
+]
+af = [
+    "e",
+    "ə",
+]
+en = ""
+no = [
+    "ablaut)",
+    "of",
+    "result",
+    "a",
+    "(as",
+]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["o"]
+af = ["u"]
+en = "_[+consonant]i"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "General Yokuts"
+to = "Buena Vista Yokuts"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = [
+    "t",
+    "tʰ",
+    "tʼ",
+]
+af = [
+    "ts",
+    "tsʰ",
+    "tsʼ",
+]
+en = "#_ “(in some words, conditioning factors unclear)ˈ"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["[+vowel +high]"]
+af = ["a"]
+en = "[+vowel +high][+consonant]_([+consonant])#"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["tʰ"]
+af = ["s"]
+en = "#_u"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Buena Vista Yokuts"
+to = "Hometwoli"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = ["∅"]
+af = ["h"]
+en = "[+vowel](ː)_, when stressed (only sometimes, “particularly before consonantsˈ)"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Buena Vista Yokuts"
+to = "Tulamni"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = [
+    "ɨ(ː)",
+    "ə(ː)",
+]
+af = [
+    "i(ː)",
+    "e(ː)",
+]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["[+vowel]ʔ"]
+af = ["[+vowel]ː"]
+en = "stressed"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Buena Vista Yokuts"
+to = "Proto-Nim-Yokuts"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = ["s"]
+af = ["ʃ"]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = [
+    "ts",
+    "tsʰ",
+    "tsʼ",
+]
+af = [
+    "tʃ",
+    "tʃʰ",
+    "tʃʼ",
+]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Proto-Nim-Yokuts"
+to = "Proto-Tule-Kaweah"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = [
+    "t",
+    "tʰ",
+    "tʼ",
+]
+af = [
+    "tʃ",
+    "tʃʰ",
+    "tʃʼ",
+]
+en = "#_ “(in some words, conditioning factors unclear)ˈ"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["l"]
+af = ["t"]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Proto-Tule-Kaweah"
+to = "Wikchamni"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = ["ʂ"]
+af = ["s"]
+en = ""
+no = [
+    "consistently)ˈ",
+    "not",
+    "but",
+    "vowels,",
+    "back",
+    "before",
+    "position",
+    "word-initial",
+    "in",
+    "allophonically",
+    "remains",
+    "“(sometimes",
+]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Proto-Tule-Kaweah"
+to = "Yawdanchi"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = []
+af = []
+en = ""
+no = [
+    "“ʃ may have merged with ʂ in some positions”",
+    "",
+]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Proto-Nim-Yokuts"
+to = "Northern Yokuts"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = [
+    "ɨ(ː)",
+    "ə(ː)",
+]
+af = [
+    "i(ː)",
+    "e(ː)",
+]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["ŋ"]
+af = ["n"]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Northern Yokuts"
+to = "Gashowu"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = [
+    "p",
+    "t",
+    "ʈ",
+    "k",
+]
+af = [
+    "b",
+    "d",
+    "ɖ",
+    "ɡ",
+]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Northern Yokuts"
+to = "Kings Valley Yokuts"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = ["i"]
+af = ["u"]
+en = "u[+consonant]_"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Northern Yokuts"
+to = "Valley Yokuts"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = []
+af = []
+en = ""
+no = [
+    "“o-raising rule (o > u / _Ci) ceases to be productive”",
+    "",
+]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Valley Yokuts"
+to = "Chukchansi"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = []
+af = []
+en = ""
+no = [
+    "/s ʃ ʂ/ may be a single alternating phoneme",
+    "",
+]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = [
+    "ʈ",
+    "ʈʰ",
+    "ʈʼ",
+]
+af = [
+    "tʃ",
+    "tʃʰ",
+    "tʃʼ",
+]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = [
+    "tʃ",
+    "tʃʰ",
+    "tʃʼ",
+]
+af = [
+    "ts",
+    "tsʰ",
+    "tsʼ",
+]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Valley Yokuts"
+to = "Tachi"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = [
+    "ʈ",
+    "ʈʰ",
+    "ʈʼ",
+]
+af = [
+    "ʈʂ",
+    "ʈʂʰ",
+    "ʈʂʼ",
+]
+en = ""
+no = [
+    "speech)ˈ",
+    "careful",
+    "in",
+    "unchanged",
+    "remains",
+    "“(ʈʼ",
+]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Valley Yokuts"
+to = "Yawelmani"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = ["ʃ"]
+af = ["s"]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = [
+    "tʃ",
+    "tʃʰ",
+    "tʃʼ",
+]
+af = [
+    "ts",
+    "tsʰ",
+    "tsʼ",
+]
+en = ""
+no = [
+    "ʈʂʼ)",
+    "ʈʂʰ",
+    "ʈʂ",
+    "to",
+    "go",
+    "these",
+    "where",
+    "diminutivesˈ,",
+    "“lexicalized",
+    "in",
+    "(except",
+]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs]]
+fr = "Proto-Yokuts"
+to = "Palewyami"
+or = "CatDoom"
+os = " from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)"
+so = ["yoku1255_0"]
+no = []
+
+[[cs.ch]]
+be = ["s"]
+af = ["ʃ"]
+en = "_i"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = [
+    "t",
+    "tʰ",
+    "tʼ",
+]
+af = [
+    "ts",
+    "tsʰ",
+    "tsʼ",
+]
+en = "#_ “(in some words"
+no = [" conditioning factors unclear)”"]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = [
+    "ts",
+    "tsʰ",
+    "tsʼ",
+]
+af = [
+    "tʃ",
+    "tʃʰ",
+    "tʃʼ",
+]
+en = "_i"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["ɨ(ː)"]
+af = ["i(ː)"]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["{u,a}"]
+af = ["e"]
+en = "_[+consonant][+vowel][+consonant]#, when stressed (short only)"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["i"]
+af = ["e"]
+en = "_[+consonant][+vowel][+consonant]#, when stressed (! _[+laryngeal], short only)"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["[+vowel]"]
+af = ["e"]
+en = "[+consonant]ˈ[+vowel][+consonant]_"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["[+vowel]"]
+af = ["i"]
+en = "[+consonant]ˈi[+consonant]_"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["[+vowel]"]
+af = ["u"]
+en = "[+consonant]ˈu[+consonant]_"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["[+vowel]"]
+af = ["o"]
+en = "[+consonant]ˈo[+consonant]_ "
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
