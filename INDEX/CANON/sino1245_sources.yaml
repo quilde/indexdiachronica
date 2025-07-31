@@ -1,0 +1,57 @@
+
+
+sino1245_0:
+  author: Handel, Z.
+  date: 1998
+  title: The Medial Systems of Old Chinese and Proto-Sino-Tibetan
+
+sino1245_1: 
+  author: Hsueh, F.S.
+  date: 1975
+  title: Phonology of Old Mandarin
+
+sino1245_2:
+  author: Coblin, W. South
+  date: 2000
+  title: A Diachronic Study of Míng Guānhuà Phonology
+  parent: 
+    title: Monumenta Serica
+    issue: 48
+    page-range: 267 – 335
+
+sino1245_3: 
+  author: 
+  - Jacques, Guillaume
+  - Alexis Michaud
+  date: 2011
+  title: "Approaching the historical phonology of three highly eroded Sino-Tibetan languages: Naxi, Na and Laze"
+  parent:
+    title: Diachronica
+    issue: 28:4
+    date: 2011
+    page-range: 468 – 498
+
+sino1245_4: 
+  author: Nagano, Yashuiki
+  date: 1979
+  title: A Historical Study of rGyarong Initials and Prefixes
+  parent: 
+    title: Linguistics of the Tibeto-Burman Area
+    issue: 4(2)
+    page-range: 44 – 68
+
+sino1245_5: 
+  author: Nagano, Yashuiki
+  date: 1979
+  title: A Historical Study of rGyarong Rhymes
+  parent: 
+    title: Linguistics of the Tibeto-Burman Area
+    issue: 5(1)
+    page-range: 37 – 47
+
+sino1245_6: 
+  author: Jacques, Guillaume
+  date: 2004
+  title: Phonologie et Morphologie du Japhug (rGyalrong)
+  organization: Université Paris-Diderot - Paris VII <tel-00138568>
+  url: https://tel.archives-ouvertes.fr/file/index/docid/138568/filename/these-japhug.pdf

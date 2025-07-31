@@ -1,26 +1,14 @@
-fa = "TODO"
+fa = "sino1245"
 
 [[cs]]
 fr = "Proto-Sino-Tibetan"
 to = "Middle Chinese"
 or = "Ran & thedukeofnuke"
 os = " from Handel, Z. (1998), The Medial Systems of Old Chinese and Proto-Sino-Tibetan"
-so = ["s0"]
-no = []
-
-[[cs.ch]]
-be = []
-af = []
-en = ""
+so = ["sino1245_0"]
 no = [
     "NB: “P T Ṭ K represent labial, dental, retroflex, and velar obstruents respectively. *r is reconstructed as being an approximant ɹ. . . .PST and OC lacked any initial/medial clusters of the form Tr-and Tl-. . . .The initials and medials for Old Chinese are the same as those for PST. Note that initial consonants separated by a hyphen (e.g., C-r-) are derived from prefixes and are not true consonant clusters.",
-    "",
 ]
-ta = [
-    "generated",
-    "unchecked",
-]
-ty = []
 
 [[cs.ch]]
 be = ["s(-)r"]
@@ -86,22 +74,10 @@ fr = "Late Middle Chinese"
 to = "Old Mandarin"
 or = "Ran"
 os = " from Hsueh, F.S. (1975), Phonology of Old Mandarin"
-so = ["s1"]
-no = []
-
-[[cs.ch]]
-be = []
-af = []
-en = ""
+so = ["sino1245_1"]
 no = [
     "NB: Ran says, “The author uses V1, V2, V3, V4, Vn, Vch, and Vta to represent Late Middle Chinese vowels. I am going to very tentatively assign the values of o, a, ia, e,?, a(ch) and a(ta) to these vowels [emphasis added]. These should be taken as orthographical convenience rather than actual speculation.” It should be noted that the vowel represented by <?> could be palatalized. Ran adds, “I am also going to number tones according to their traditional order, i.e. F1, F2, F3, F4, F5. Since tones change rapidly, it is impossible to accurately reconstruct their values; we can only know how many there were, and agree on an order to renumerate them. Middle Chinese starts out with no F2.” For the purposes of this list of sound changes, tones are superscript numbers following vowel markers.",
-    "",
 ]
-ta = [
-    "generated",
-    "unchecked",
-]
-ty = []
 
 [[cs.ch]]
 be = ["∅"]
@@ -554,7 +530,7 @@ fr = "Old Mandarin"
 to = "Modern Pekingese"
 or = "Ran"
 os = " from Hsueh, F.S. (1975), Phonology of Old Mandarin"
-so = ["1"]
+so = ["sino1245_1"]
 no = []
 
 [[cs.ch]]
@@ -722,7 +698,7 @@ fr = "Sin Sukchu"
 to = "Guānhuà"
 or = "Pogostick Man"
 os = " from Coblin, W. South (2000), “A Diachronic Study of Míng Guānhuà Phonology”. Monumenta Serica 48:267 – 335"
-so = ["s2"]
+so = ["sino1245_2"]
 no = []
 
 [[cs.ch]]
@@ -1947,7 +1923,7 @@ fr = "Proto-Naish"
 to = "Laze"
 or = "Pogostick Man"
 os = " from Jacques, Guillaume, and Alexis Michaud (2011), “Approaching the historical phonology of three highly eroded Sino-Tibetan languages: Naxi, Na and Laze”. Diachronica 28:4 (2011), 468 – 498"
-so = ["s3"]
+so = ["sino1245_3"]
 no = []
 
 [[cs.ch]]
@@ -2210,7 +2186,7 @@ fr = "Proto-Naish"
 to = "Mosuo (Na)"
 or = "Pogostick Man"
 os = " from Jacques, Guillaume, and Alexis Michaud (2011), “Approaching the historical phonology of three highly eroded Sino-Tibetan languages: Naxi, Na and Laze”. Diachronica 28:4 (2011), 468 – 498"
-so = ["3"]
+so = ["sino1245_3"]
 no = []
 
 [[cs.ch]]
@@ -2435,7 +2411,7 @@ fr = "Proto-Naish"
 to = "Naxi"
 or = "Pogostick Man"
 os = " from Jacques, Guillaume, and Alexis Michaud (2011), “Approaching the historical phonology of three highly eroded Sino-Tibetan languages: Naxi, Na and Laze”. Diachronica 28:4 (2011), 468 – 498"
-so = ["3"]
+so = ["sino1245_3"]
 no = []
 
 [[cs.ch]]
@@ -2710,7 +2686,10 @@ fr = "Proto-rGyalrongic"
 to = "bTshan La"
 or = "Pogostick Man"
 os = " from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47"
-so = ["s4"]
+so = [
+    "sino1245_4",
+    "sino1245_5",
+]
 no = []
 
 [[cs.ch]]
@@ -3140,7 +3119,10 @@ fr = "Proto-rGyalrongic"
 to = "Chos Kia"
 or = "Pogostick Man"
 os = " from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47"
-so = ["4"]
+so = [
+    "sino1245_4",
+    "sino1245_5",
+]
 no = []
 
 [[cs.ch]]
@@ -3701,7 +3683,10 @@ fr = "Proto-rGyalrongic"
 to = "Hanniu"
 or = "Pogostick Man"
 os = " from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47"
-so = ["4"]
+so = [
+    "sino1245_4",
+    "sino1245_5",
+]
 no = []
 
 [[cs.ch]]
@@ -3850,7 +3835,7 @@ fr = "Proto-rGyalrongic"
 to = "Japhug"
 or = "Pogostick Man"
 os = " from Jacques, Guillaume (2004), “Phonologie et Morphologie du Japhug (rGyalrong)”. UniversitÃ© Paris-Diderot -Paris VII <tel-00138568>. <https:"
-so = ["s5"]
+so = ["sino1245_6"]
 no = []
 
 [[cs.ch]]
@@ -3972,7 +3957,10 @@ fr = "Proto-rGyalrongic"
 to = "Kham To"
 or = "Pogostick Man"
 os = " from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47"
-so = ["4"]
+so = [
+    "sino1245_4",
+    "sino1245_5",
+]
 no = []
 
 [[cs.ch]]
@@ -4330,7 +4318,10 @@ fr = "Proto-rGyalrongic"
 to = "lCog Rtse"
 or = "Pogostick Man"
 os = " from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47"
-so = ["4"]
+so = [
+    "sino1245_4",
+    "sino1245_5",
+]
 no = []
 
 [[cs.ch]]
@@ -4639,7 +4630,10 @@ fr = "Proto-rGyalrongic"
 to = "Pati"
 or = "Pogostick Man"
 os = " from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47"
-so = ["4"]
+so = [
+    "sino1245_4",
+    "sino1245_5",
+]
 no = []
 
 [[cs.ch]]
@@ -4761,7 +4755,10 @@ fr = "Proto-rGyalrongic"
 to = "Suo Mo"
 or = "Pogostick Man"
 os = " from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47"
-so = ["4"]
+so = [
+    "sino1245_4",
+    "sino1245_5",
+]
 no = []
 
 [[cs.ch]]
@@ -5098,7 +5095,10 @@ fr = "Proto-rGyalrongic"
 to = "Trung"
 or = "Pogostick Man"
 os = " from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47"
-so = ["4"]
+so = [
+    "sino1245_4",
+    "sino1245_5",
+]
 no = []
 
 [[cs.ch]]
@@ -5233,7 +5233,10 @@ fr = "Proto-rGyalrongic"
 to = "Tsa Ku Nao"
 or = "Pogostick Man"
 os = " from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47"
-so = ["4"]
+so = [
+    "sino1245_4",
+    "sino1245_5",
+]
 no = []
 
 [[cs.ch]]
@@ -5619,7 +5622,10 @@ fr = "Proto-rGyalrongic"
 to = "Tzu Ta"
 or = "Pogostick Man"
 os = " from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47"
-so = ["4"]
+so = [
+    "sino1245_4",
+    "sino1245_5",
+]
 no = []
 
 [[cs.ch]]
@@ -6061,7 +6067,10 @@ fr = "Proto-rGyalrongic"
 to = "Wassu"
 or = "Pogostick Man"
 os = " from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47"
-so = ["4"]
+so = [
+    "sino1245_4",
+    "sino1245_5",
+]
 no = []
 
 [[cs.ch]]
@@ -6372,7 +6381,7 @@ fr = "Old Tibetan"
 to = "Amdo dialects"
 or = "Pogostick Man"
 os = " from Jacques, Guillaume (2004), “Phonologie et Morphologie du Japhug (rGyalrong)”. Université Paris-Diderot – Paris VII <tel-00138568>. <https:"
-so = ["s6"]
+so = ["sino1245_6"]
 no = []
 
 [[cs.ch]]

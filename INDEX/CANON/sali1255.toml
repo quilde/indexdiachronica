@@ -1,20 +1,11 @@
-fa = "TODO"
-
-[[cs]]
-fr = "refer"
-to = "low, mid, and high tones, respectively. Not all Salishan languages have all three tones; for most, there is no tone 2 (mid). Vowel pairs in between curly braces 〈{ }〉 and with a tilde between are pairs which apparently existed in some sort of ablaut-like alternation."
-or = "(From Kuipers"
-os = " Aert H. (1981), “On Reconstructing the Proto-Salish Sound System”. International Journal of American Linguistics 47(4):323 – 335; and Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages)"
-so = ["s0"]
-no = []
-ch = []
+fa = "sali1255"
 
 [[cs]]
 fr = "Proto-Central Salish"
 to = "Comox"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["s1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -204,7 +195,7 @@ fr = "Proto-Central Salish"
 to = "Chilliwack Halkomelem"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -448,7 +439,7 @@ fr = "Proto-Central Salish"
 to = "Cowichan Halkomelem"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -615,7 +606,7 @@ fr = "Proto-Central Salish"
 to = "Musqueam Halkomelem"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -804,7 +795,7 @@ fr = "Proto-Central Salish"
 to = "Klallam"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -1039,7 +1030,7 @@ fr = "Proto-Central Salish"
 to = "Lushootseed"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -1235,7 +1226,7 @@ fr = "Proto-Central Salish"
 to = "Nooksack"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -1495,7 +1486,7 @@ fr = "Proto-Central Salish"
 to = "Lummi Northern Straits"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -1757,7 +1748,7 @@ fr = "Proto-Central Salish"
 to = "Saanich Northern Straits"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -2009,7 +2000,7 @@ fr = "Proto-Central Salish"
 to = "Songish Northern Straits"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -2261,7 +2252,7 @@ fr = "Proto-Central Salish"
 to = "Sooke Northern Straits"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -2502,7 +2493,7 @@ fr = "Proto-Central Salish"
 to = "Pentlatch"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -2637,7 +2628,7 @@ fr = "Proto-Central Salish"
 to = "Sechelt"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -2788,7 +2779,7 @@ fr = "Proto-Central Salish"
 to = "Sqamish"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -2928,7 +2919,7 @@ fr = "Proto-Central Salish"
 to = "Twana"
 or = "Pogostick Man"
 os = " from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages"
-so = ["1"]
+so = ["sali1255_0"]
 no = []
 
 [[cs.ch]]
@@ -3113,7 +3104,7 @@ fr = "Proto-Interior Salish"
 to = "Columbian and Okanagan Nasal-to-Vowel Shifts"
 or = "Pogostick Man"
 os = " from Kinkade, Dale M. “Shifts of Nasals to Vowels in Interior Salish”"
-so = ["s2"]
+so = ["sali1255_1"]
 no = []
 
 [[cs.ch]]
@@ -3132,7 +3123,7 @@ fr = "Proto-Interior Salish"
 to = "Thompson Nasal-to-Vowel Shifts"
 or = "Pogostick Man"
 os = " from Kinkade, Dale M. “Shifts of Nasals to Vowels in Interior Salish”"
-so = ["2"]
+so = ["sali1255_1"]
 no = []
 
 [[cs.ch]]
@@ -3162,7 +3153,7 @@ fr = "Shuswap"
 to = "Eastern Shuswap Nasal-to-Vowel Shifts"
 or = "Pogostick Man"
 os = " from Kinkade, Dale M. “Shifts of Nasals to Vowels in Interior Salish”"
-so = ["2"]
+so = ["sali1255_1"]
 no = []
 
 [[cs.ch]]
@@ -3238,7 +3229,7 @@ fr = "Shuswap"
 to = "Spokane-Kalispel Shuswap Nasal-to-Vowel Shifts"
 or = "Pogostick Man"
 os = " from Kinkade, Dale M. “Shifts of Nasals to Vowels in Interior Salish”"
-so = ["2"]
+so = ["sali1255_1"]
 no = []
 
 [[cs.ch]]
