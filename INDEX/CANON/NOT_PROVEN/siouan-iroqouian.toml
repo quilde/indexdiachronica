@@ -1,0 +1,369 @@
+fa = "TODO"
+
+[[cs]]
+fr = "Proto-Siouan-Iroquoian"
+to = "Proto-Iroquoian"
+or = "Pogostick Man"
+os = " from Chafe, Wallace L. (1964), “Another Look at Siouan and Iroquoian”. American Anthropologist New Series, 66:852 – 862; and from cedh aumdmanh’s Iroquoian changes"
+so = ["s0"]
+no = []
+
+[[cs.ch]]
+be = ["w"]
+af = ["∅"]
+en = "_{o,õ,ı̃}"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["m"]
+af = ["w"]
+en = "_ã"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["t"]
+af = ["ts"]
+en = "_{i,ı̃}"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["tʰ"]
+af = ["ts"]
+en = "_i"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["tʰ"]
+af = ["n"]
+en = "else"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["ã"]
+af = ["ẽ"]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["e"]
+af = ["i"]
+en = "r_ʔ"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["r"]
+af = ["ts"]
+en = "_i"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["ı̃"]
+af = ["i"]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["k"]
+af = ["∅"]
+en = "t_"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["kʰ"]
+af = ["r"]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["m"]
+af = ["n"]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["p"]
+af = ["∅"]
+en = "[+consonant]_ ! s_"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["p"]
+af = ["kʷ"]
+en = "else"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["pʰ"]
+af = ["ʍ"]
+en = ""
+no = [
+    "here)",
+    "〈hw〉",
+    "has",
+    "proper",
+    "paper",
+    "the",
+    "guess;",
+    "a",
+    "of",
+    "bit",
+    "a",
+    "is",
+    "(this",
+]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = [
+    "ʃ",
+    "θ",
+]
+af = [
+    "s",
+    "t",
+]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = []
+af = []
+en = ""
+no = [
+    "The paper is unclear about what happened to /u/.",
+    "",
+]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["x"]
+af = ["∅"]
+en = "_k"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["x"]
+af = ["h"]
+en = "_[+consonant] ! [+consonant]_[+consonant]"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["x"]
+af = ["k"]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["ʔ"]
+af = ["∅"]
+en = "[+consonant]_"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+
+[[cs]]
+fr = "Proto-Siouan-Iroquoian"
+to = "Proto-Siouan"
+or = "Pogostick Man"
+os = " from Chafe, Wallace L. (1964), “Another Look at Siouan and Iroquoian”. American Anthropologist New Series, 66:852 – 862; and from cedh aumdmanh’s Iroquoian changes"
+so = ["0"]
+no = []
+
+[[cs.ch]]
+be = [
+    "ẽ",
+    "õ",
+]
+af = [
+    "ı̃",
+    "ũ",
+]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["{t,h}"]
+af = ["∅"]
+en = "s_"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["h"]
+af = ["∅"]
+en = "[+vowel]_[+consonant]"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["s"]
+af = ["∅"]
+en = "h_"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["θ"]
+af = ["r"]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["ʔ"]
+af = ["∅"]
+en = "[+vowel]_"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["x"]
+af = ["ç"]
+en = "_{i,u}"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = []
+af = []
+en = ""
+no = [
+    "Also, apparently /tʲ/ got picked up and added to the phonology somewhere along the line, but the circumstances are unclear",
+    "",
+]
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
