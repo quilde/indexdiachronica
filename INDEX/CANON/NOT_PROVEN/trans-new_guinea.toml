@@ -1,0 +1,79 @@
+fa ="Trans-New-Guinea not proven"
+
+[[cs]]
+fr = "Proto-Trans New Guinea"
+to = "Kiwai"
+or = "Pogostick Man"
+os = " from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In Languages & Linguistics in Melanesia Special Issue I:89 – 164"
+so = ["0"]
+no = []
+
+[[cs.ch]]
+be = [
+    "t",
+    "k",
+    "ᵐb",
+]
+af = [
+    "{s,t}",
+    "{ɡ,∅}",
+    "{b,p}",
+]
+en = "#_"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = [
+    "t",
+    "ᵐb",
+    "ⁿd",
+    "{k,ᵑɡ}",
+    "nj",
+]
+af = [
+    "{r,t}",
+    "p",
+    "{d,t}",
+    "ɡ",
+    "r",
+]
+en = "[+vowel]_[+vowel]"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = ["s"]
+af = ["{s,t}"]
+en = "#_ (?)"
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []
+
+[[cs.ch]]
+be = [
+    "u",
+    "i",
+]
+af = [
+    "{u,o}",
+    "{i,e}",
+]
+en = ""
+no = []
+ta = [
+    "generated",
+    "unchecked",
+]
+ty = []

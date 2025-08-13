@@ -1,11 +1,16 @@
-fa = "TODO"
+fa = "ural1272"
 
 [[cs]]
 fr = "Proto-Uralic"
 to = "Pre-Finnic"
 or = "Tropylium"
 os = " from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. Otava; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. WSOY; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. Mémoires de la Société Finno-Ougrienne 253. <http:"
-so = ["s0"]
+so = [
+    "ural1272_0",
+    "ural1272_1",
+    "ural1272_2",
+    "ural1272_3",
+]
 no = []
 
 [[cs.ch]]
@@ -137,7 +142,12 @@ fr = "Pre-Finnic"
 to = "Proto-Finnic"
 or = "Tropylium"
 os = " from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. Otava; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. WSOY; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. Mémoires de la Société Finno-Ougrienne 253. <http:"
-so = ["0"]
+so = [
+    "ural1272_0",
+    "ural1272_1",
+    "ural1272_2",
+    "ural1272_3",
+]
 no = []
 
 [[cs.ch]]
@@ -729,7 +739,12 @@ fr = "Proto-Finnic"
 to = "Proto-Finnish"
 or = "Tropylium"
 os = " from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. Otava; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. WSOY; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. Mémoires de la Société Finno-Ougrienne 253. <http:"
-so = ["0"]
+so = [
+    "ural1272_0",
+    "ural1272_1",
+    "ural1272_2",
+    "ural1272_3",
+]
 no = []
 
 [[cs.ch]]
@@ -1078,7 +1093,12 @@ fr = "Proto-Finnish"
 to = "Standard Finnish"
 or = "Tropylium"
 os = " from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. Otava; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. WSOY; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. Mémoires de la Société Finno-Ougrienne 253. <http:"
-so = ["0"]
+so = [
+    "ural1272_0",
+    "ural1272_1",
+    "ural1272_2",
+    "ural1272_3",
+]
 no = []
 
 [[cs.ch]]
@@ -1566,7 +1586,12 @@ fr = "Standard Finnish"
 to = "Modern Standard Finnish"
 or = "Tropylium"
 os = " from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. Otava; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. WSOY; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. Mémoires de la Société Finno-Ougrienne 253. <http:"
-so = ["0"]
+so = [
+    "ural1272_0",
+    "ural1272_1",
+    "ural1272_2",
+    "ural1272_3",
+]
 no = []
 
 [[cs.ch]]
@@ -1626,7 +1651,12 @@ fr = "Proto-Finnic"
 to = "Livonian"
 or = "Tropylium"
 os = " from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. Otava; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. WSOY; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. Mémoires de la Société Finno-Ougrienne 253. <http:"
-so = ["0"]
+so = [
+    "ural1272_0",
+    "ural1272_1",
+    "ural1272_2",
+    "ural1272_3",
+]
 no = []
 
 [[cs.ch]]

@@ -1,0 +1,30 @@
+
+
+ural1272_0:
+  author: Hakulinen, Lauri
+  date: 1979
+  title: Suomen kielen rakenne ja kehitys
+  location: Otava
+  note: "[esse] not sure that I interpreted Otava correctly here"
+
+ural1272_1: 
+  author: Häkkinen, Kaisa
+  date: 2004
+  title: Nykysuomen etymologinen sanakirja WSOY
+
+ural1272_2: 
+  author: Kallio, Petri
+  date: 2007
+  title: Kantasuomen konsonanttihistoriaa
+  parent: 
+    title: Mémoires de la Société Finno-Ougrienne 253
+  url: http://www.sgr.fi/sust/sust253/sust253_kallio.pdf
+
+ural1272_3: 
+  author: Janhunen, Juha
+  date: 2007
+  title: The primary laryngeal in Uralic and beyond
+  parent: 
+    title: Mémoires de la Société Finno-Ougrienne 253
+  url: http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf
+

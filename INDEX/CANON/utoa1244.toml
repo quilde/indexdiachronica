@@ -1,11 +1,11 @@
-fa = "TODO"
+fa = "utoa1244"
 
 [[cs]]
 fr = "Proto-Uto-Aztecan"
 to = "Comanche"
 or = "Radius Solis"
 os = " from from Voegelin, Charles F., Florence M. Voegelin, & Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. International Journal of American Linguistics 28: Memoir 17"
-so = ["s0"]
+so = ["utoa1244_0"]
 no = []
 
 [[cs.ch]]
@@ -78,7 +78,7 @@ fr = "Proto-Uto-Aztecan"
 to = "Hopi"
 or = "Radius Solis"
 os = " from from Voegelin, Charles F., Florence M. Voegelin, & Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. International Journal of American Linguistics 28: Memoir 17"
-so = ["0"]
+so = ["utoa1244_0"]
 no = []
 
 [[cs.ch]]
@@ -169,7 +169,7 @@ fr = "Proto-Uto-Aztecan"
 to = "Luiseño"
 or = "Radius Solis"
 os = " from from Voegelin, Charles F., Florence M. Voegelin, & Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. International Journal of American Linguistics 28: Memoir 17"
-so = ["0"]
+so = ["utoa1244_0"]
 no = []
 
 [[cs.ch]]
@@ -338,7 +338,7 @@ fr = "Proto-Uto-Aztecan"
 to = "Nahuatl"
 or = "Radius Solis"
 os = " from from Voegelin, Charles F., Florence M. Voegelin, & Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. International Journal of American Linguistics 28: Memoir 17"
-so = ["0"]
+so = ["utoa1244_0"]
 no = []
 
 [[cs.ch]]
@@ -475,7 +475,7 @@ fr = "Proto-Mono-Kawaiisu"
 to = "Kawaiisu"
 or = "Pogostick Man"
 os = " from Klein, Sheldon (1959), “Comparative Mono-Kawaiisu”. International Journal of American Linguistics 25(4):233 – 238"
-so = ["s1"]
+so = ["utoa1244_1"]
 no = []
 
 [[cs.ch]]
@@ -649,7 +649,7 @@ fr = "Proto-Mono-Kawaiisu"
 to = "Mono"
 or = "Pogostick Man"
 os = " from Klein, Sheldon (1959), “Comparative Mono-Kawaiisu”. International Journal of American Linguistics 25(4):233 – 238"
-so = ["1"]
+so = ["utoa1244_1"]
 no = []
 
 [[cs.ch]]
@@ -734,7 +734,7 @@ fr = "Proto-Uto-Aztecan"
 to = "Tohono O’odham"
 or = "Radius Solis"
 os = " from from Voegelin, Charles F., Florence M. Voegelin, & Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. International Journal of American Linguistics 28: Memoir 17"
-so = ["0"]
+so = ["utoa1244_0"]
 no = []
 
 [[cs.ch]]

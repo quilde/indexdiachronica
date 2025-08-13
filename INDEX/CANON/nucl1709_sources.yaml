@@ -1,0 +1,43 @@
+
+
+nucl1709_0:
+  type: article
+  author: Pawley, Andrew
+  date: 2012
+  title: How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects
+  parent: 
+    title: Languages & Linguistics in Melanesia
+    issue: Special Issue I
+  page-range: 89 – 164
+
+nucl1709_1:
+  author: Haiman, John
+  date: 1987
+  title: Proto-Gorokan Syllable Structure
+  parent: 
+    title: Language and Linguistics in Melanesia
+    issue: 16(1 – 2)
+  page-range: 1 – 22
+  note: Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”)
+
+nucl1709_2: 
+  author: Ford, Kevin
+  date: 1993
+  title: A Preliminary Comparison of Kamano-Yagaria
+  parent: 
+    title: Language and Linguistics in Melanesia
+    issue: 24,2
+  page-range: 191 – 202
+
+nucl1709_3: 
+  editor: 
+  - Lewis, M. Paul
+  - Gary F. Simons
+  - Charles D. Fennig
+  date: 2014
+  title: Gorokan
+  parent: 
+    title: "Ethnologue: Languages of the World, Seventeenth edition."
+  location: Dallas, Texas
+  organization: SIL International
+  url: http://www.ethnologue.com/17/subgroups/gorokan/

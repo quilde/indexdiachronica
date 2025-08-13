@@ -1,11 +1,11 @@
-fa = "TODO"
+fa = "nucl1709"
 
 [[cs]]
 fr = "Proto-Trans New Guinea"
 to = "ApalÉ¨"
 or = "Pogostick Man"
 os = " from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In Languages & Linguistics in Melanesia Special Issue I:89 – 164"
-so = ["s0"]
+so = ["nucl1709_0"]
 no = []
 
 [[cs.ch]]
@@ -81,7 +81,7 @@ fr = "Proto-Trans New Guinea"
 to = "Asmat"
 or = "Pogostick Man"
 os = " from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In Languages & Linguistics in Melanesia Special Issue I:89 – 164"
-so = ["0"]
+so = ["nucl1709_0"]
 no = []
 
 [[cs.ch]]
@@ -164,7 +164,7 @@ fr = "Proto-Trans New Guinea"
 to = "Binandere"
 or = "Pogostick Man"
 os = " from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In Languages & Linguistics in Melanesia Special Issue I:89 – 164"
-so = ["0"]
+so = ["nucl1709_0"]
 no = []
 
 [[cs.ch]]
@@ -254,7 +254,7 @@ fr = "Proto-Trans New Guinea"
 to = "Kaeti"
 or = "Pogostick Man"
 os = " from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In Languages & Linguistics in Melanesia Special Issue I:89 – 164"
-so = ["0"]
+so = ["nucl1709_0"]
 no = []
 
 [[cs.ch]]
@@ -324,7 +324,11 @@ fr = "Proto-Gorokan"
 to = "Asaro"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["s1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -371,7 +375,11 @@ fr = "Proto-Gorokan"
 to = "North Fore"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -431,7 +439,11 @@ fr = "Proto-Gorokan"
 to = "South Fore"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -508,7 +520,11 @@ fr = "Proto-Gorokan"
 to = "Gende"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -527,7 +543,11 @@ fr = "Proto-Gorokan"
 to = "Gimi"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -567,7 +587,11 @@ fr = "Proto-Gorokan"
 to = "Hua"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -586,7 +610,11 @@ fr = "Proto-Gorokan"
 to = "Kamano"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -605,7 +633,11 @@ fr = "Proto-Gorokan"
 to = "Move"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -675,7 +707,11 @@ fr = "Proto-Gorokan"
 to = "Siane"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -722,7 +758,11 @@ fr = "Proto-Gorokan"
 to = "Yagaria"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -753,7 +793,11 @@ fr = "Proto-Kainantu"
 to = "Auyana"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -832,7 +876,11 @@ fr = "Proto-Kainantu"
 to = "Awa"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -905,7 +953,11 @@ fr = "Proto-Kainantu"
 to = "Gadsup"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -997,7 +1049,11 @@ fr = "Proto-Kainantu"
 to = "Usarufa"
 or = "Pogostick Man"
 os = " from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(°– 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http:"
-so = ["1"]
+so = [
+    "nucl1709_1",
+    "nucl1709_2",
+    "nucl1709_3",
+]
 no = []
 
 [[cs.ch]]
@@ -1066,7 +1122,7 @@ fr = "Proto-Trans New Guinea"
 to = "Kalam"
 or = "Pogostick Man"
 os = " from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In Languages & Linguistics in Melanesia Special Issue I:89 – 164"
-so = ["0"]
+so = ["nucl1709_0"]
 no = []
 
 [[cs.ch]]
@@ -1110,7 +1166,7 @@ fr = "Proto-Trans New Guinea"
 to = "Kâte"
 or = "Pogostick Man"
 os = " from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In Languages & Linguistics in Melanesia Special Issue I:89 – 164"
-so = ["0"]
+so = ["nucl1709_0"]
 no = []
 
 [[cs.ch]]
@@ -1194,90 +1250,14 @@ ta = [
 ]
 ty = []
 
-[[cs]]
-fr = "Proto-Trans New Guinea"
-to = "Kiwai"
-or = "Pogostick Man"
-os = " from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In Languages & Linguistics in Melanesia Special Issue I:89 – 164"
-so = ["0"]
-no = []
 
-[[cs.ch]]
-be = [
-    "t",
-    "k",
-    "ᵐb",
-]
-af = [
-    "{s,t}",
-    "{ɡ,∅}",
-    "{b,p}",
-]
-en = "#_"
-no = []
-ta = [
-    "generated",
-    "unchecked",
-]
-ty = []
-
-[[cs.ch]]
-be = [
-    "t",
-    "ᵐb",
-    "ⁿd",
-    "{k,ᵑɡ}",
-    "nj",
-]
-af = [
-    "{r,t}",
-    "p",
-    "{d,t}",
-    "ɡ",
-    "r",
-]
-en = "[+vowel]_[+vowel]"
-no = []
-ta = [
-    "generated",
-    "unchecked",
-]
-ty = []
-
-[[cs.ch]]
-be = ["s"]
-af = ["{s,t}"]
-en = "#_ (?)"
-no = []
-ta = [
-    "generated",
-    "unchecked",
-]
-ty = []
-
-[[cs.ch]]
-be = [
-    "u",
-    "i",
-]
-af = [
-    "{u,o}",
-    "{i,e}",
-]
-en = ""
-no = []
-ta = [
-    "generated",
-    "unchecked",
-]
-ty = []
 
 [[cs]]
 fr = "Proto-Trans New Guinea"
 to = "Selepet"
 or = "Pogostick Man"
 os = " from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In Languages & Linguistics in Melanesia Special Issue I:89 – 164"
-so = ["0"]
+so = ["nucl1709_0"]
 no = []
 
 [[cs.ch]]
@@ -1379,7 +1359,7 @@ fr = "Proto-Trans New Guinea"
 to = "Telefol"
 or = "Pogostick Man"
 os = " from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In Languages & Linguistics in Melanesia Special Issue I:89 – 164"
-so = ["0"]
+so = ["nucl1709_0"]
 no = []
 
 [[cs.ch]]
@@ -1428,7 +1408,7 @@ fr = "Proto-Trans New Guinea"
 to = "Middle Wahgi"
 or = "Pogostick Man"
 os = " from Pawley, Andrew (2012). “How Reconstructible is Proto Trans New Guinea? Problems, Progress, Prospects”. In Languages & Linguistics in Melanesia Special Issue I:89 – 164"
-so = ["0"]
+so = ["nucl1709_0"]
 no = []
 
 [[cs.ch]]
