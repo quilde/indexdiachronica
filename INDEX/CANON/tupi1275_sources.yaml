@@ -7,6 +7,7 @@ tupi1275_0:
     - Ana Vilacy Galucio 
   date: 1994
   title: "Reconstruction of Proto-Tupari Consonants and Vowels"
+  page-range: 119 – 137
   parent:
     - title: "Report 8: Survey of California and Other Indian Languages: Proceeds of the Meeting of the Society for the Study of the Indigenous Languages of the Americas"
       date: 1993
@@ -15,7 +16,6 @@ tupi1275_0:
     - title: Hokan-Penutian Workshop
       volume: July 3
       date: 1993
-      page-range: 119 – 137
 
 tupi1275_1:
   author: Lemle, Miriam
@@ -33,8 +33,8 @@ tupi1275_2:
   - David J. Holbrook
   date: 2013
   title: "A report and comparative-historical look at the Cinta Larga, Suruí, Gavião and Zoró languages"
+  page-range: 14 – 31
   parent:
     title: Working Papers of the Linguistics Circle of the University of Victoria
     volume: 23
-    page-range: 14 – 31
 

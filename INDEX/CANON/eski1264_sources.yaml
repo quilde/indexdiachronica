@@ -7,12 +7,12 @@ eski1264_0:
   - Morris Swadesh
   date: 1951
   title: "Kleinschmidt Centennial V: Eskimo Aleut Correspondences"
+  page-range: 209 – 216
   parent:
     title: International Journal of American Linguistics
     volume: 17
     serial-number: 4
     date: 1951-10
-    page-range: 209 – 216
 
 eski1264_1:
   type: article
@@ -20,9 +20,9 @@ eski1264_1:
   - Swadesh, Morris
   date: 1952
   title: "Unaaliq and Proto Eskimo IV: Diachronic Notes"
+  page-range: 166–171
   parent: 
     title: International Journal of American Linguistics
     volume: 18
     serial-number: 3
     date: 1952-07
-    page-range: 166–171 

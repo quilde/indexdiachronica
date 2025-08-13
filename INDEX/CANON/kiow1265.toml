@@ -1,11 +1,14 @@
-fa = "TODO"
+fa = "kiow1265"
 
 [[cs]]
 fr = "Proto-Tanoan"
 to = "Jimez"
 or = "Pogostick Man"
 os = " from Wikipedia contributors (2012), “Tanoan languages”. Wikipedia, the Free Encyclopedia. <http:"
-so = ["s0"]
+so = [
+    "kiow1265_0",
+    "kiow1265_1",
+]
 no = []
 
 [[cs.ch]]
@@ -123,7 +126,10 @@ fr = "Proto-Tanoan"
 to = "Kiowa"
 or = "Pogostick Man"
 os = " from Wikipedia contributors (2012), “Tanoan languages”. Wikipedia, the Free Encyclopedia. <http:"
-so = ["0"]
+so = [
+    "kiow1265_0",
+    "kiow1265_1",
+]
 no = []
 
 [[cs.ch]]
@@ -195,7 +201,10 @@ fr = "Proto-Tanoan"
 to = "Taos"
 or = "Pogostick Man"
 os = " from Wikipedia contributors (2012), “Tanoan languages”. Wikipedia, the Free Encyclopedia. <http:"
-so = ["0"]
+so = [
+    "kiow1265_0",
+    "kiow1265_1",
+]
 no = []
 
 [[cs.ch]]
@@ -289,7 +298,10 @@ fr = "Proto-Tanoan"
 to = "Tewa"
 or = "Pogostick Man"
 os = " from Wikipedia contributors (2012), “Tanoan languages”. Wikipedia, the Free Encyclopedia. <http:"
-so = ["0"]
+so = [
+    "kiow1265_0",
+    "kiow1265_1",
+]
 no = []
 
 [[cs.ch]]

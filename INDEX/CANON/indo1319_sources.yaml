@@ -180,6 +180,7 @@ indo1319_26:
   author: Goblirsch, Kurt Gustav 
   date: 2002
   title: "The North Frisian lenition and Danish linguistic hegemony"
+  page-range: 46 – 65 
   parent:
     author:
       - Carr, Gerald F.
@@ -187,7 +188,6 @@ indo1319_26:
     title: New Insights in Germanic Linguistics
     date: 2002
     volume: 3
-    page-range: 46 – 65 
 
 indo1319_27:
   type: web
@@ -304,11 +304,11 @@ indo1319_44:
   author: Tucker, R. Whitney
   date: 1969
   title: "Chronology of Greek Sound Changes"
+  page-range: 36 – 47
   parent:
     title: The American Journal of Philology 
     volume: 90
     serial-number: 1
-    page-range: 36 – 47
 
 indo1319_45:
   type: web
@@ -327,13 +327,13 @@ indo1319_47:
   author: Shukla, Shaligram
   date: 1974
   title: "Phonological change and dialect variation in Middle-Indo-Aryan"
+  page-range: 391-401
   parent: 
     editor:
       - Anderson, J., 
       - C. Jones
     title: Historical Linguistics
     volume: 2
-    page-range: 391-401
 
 indo1319_48:
   type: article

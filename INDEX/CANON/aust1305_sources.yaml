@@ -4,10 +4,10 @@ aust1305_0:
   author: Thompson, Laurence C. 
   date: 1976
   title: “Proto-Viet-Muong Phonology”
+  page-range: 1113 – 1203
   parent: 
     title: Oceanic Linguistics Special Publications 13, Austroasiatic Studies 
     volume: 2 
-    page-range: 1113 – 1203
   
 aust1305_1:
   type: web
@@ -28,10 +28,10 @@ aust1305_3:
   author: Gage, William W. 
   date: 1985
   title: "Glottal Stops and Vietnamese Tonogenesis"
+  page-range: 21 – 36
   parent:
     title: Oceanic Linguistics Special Publications 
     issue: 20 
-    page-range: 21 – 36
   
 aust1305_4: 
   type: article

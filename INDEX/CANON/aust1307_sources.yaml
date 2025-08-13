@@ -12,11 +12,11 @@ aust1307_1:
   author: Adelaar, Alexander
   date: 2005
   title: "Malayo-Sumbawan"
+  page-range: 357 – 388
   parent: 
     title: Oceanic Linguistics 
     volume: 44
     serial-number: 2
-    page-range: 357 – 388 
     
 aust1307_2:
   type: book
@@ -46,22 +46,22 @@ aust1307_5:
   author: Adelaar, K.A.
   date: 1981
   title: "Reconstruction of Proto-Batak Phonology"
+  page-range: 1 – 20
   parent: 
     author: Blust, Robert (ed.)
     title: Historical Linguistics in Indonesia 
     volume: 1
-    page-range: 1 – 20
     
 aust1307_6:
   type: article
   author: Blust, Robert
   date: 2000
   title: "Chamorro Historical Phonology"
+  page-range: 83 – 122
   parent: 
     title: Oceanic Linguistics
     volume: 39
     serial-number: 1
-    page-range: 83 – 122
     
 aust1307_7:
   type: reference
@@ -74,32 +74,32 @@ aust1307_8:
   author: Blust, Robert 
   date: 2009
   title: "Palauan Historical Phonology: Whence the Intrusive Velar Nasal?"
+  page-range: 307 – 336
   parent: 
     title: Oceanic Linguistics
     volume: 48
     serial-number: 2
-    page-range: 307 – 336
     
 aust1307_9:
   author: Blust, Robert
   date: 2002 
   title: "Kiput Historical Phonology"
+  page-range: 384 – 438
   parent: 
     title: Oceanic Linguistics
     volume: 41
     serial-number: 2
-    page-range: 384 – 438
   
   
 aust1307_10:
   author: Blust, Robert
   date: 2007 
   title: "Òma Lóngh Historical Phonology"
+  page-range: 1 – 53
   parent: 
     title: Oceanic Linguistics
     volume: 46
     serial-number: 1
-    page-range: 1 – 53 
     
 aust1307_11:
   type: book
@@ -124,22 +124,22 @@ aust1307_14:
   author: Ozanne-Rivierre, Françoise
   date: 1992
   title: "The Proto-Oceanic Consonantal System and the Languages of New Caledonia"
+  page-range: 191 – 207
   parent: 
     title: Oceanic Linguistics 
     volume: 31
     serial-number: 2
-    page-range: 191 – 207
   
 aust1307_15:
   type: article
   author: Ozanne-Rivierre, Françoise
   date: 1995
   title: "Structural Changes in the Languages of Northern New Caledonia"
+  page-range: 44 – 72
   parent: 
     title: Oceanic Linguistics 
     volume: 34
     serial-number: 1
-    page-range: 44 – 72
     
 aust1307_16:
   type: article
@@ -148,11 +148,11 @@ aust1307_16:
   - Åshlid Næss
   date: 2007
   title: "An Oceanic Origin for Äiwoo, the Language of the Reef Islands?"
+  page-range: 456 – 498
   parent: 
     title: Oceanic Linguistics 
     volume: 46
     serial-number: 2
-    page-range: 456 – 498 
     
 aust1307_17:
   type: article
@@ -165,11 +165,11 @@ aust1307_18:
   author: Lynch, John
   date: 2005
   title: "The Apicolabial Shift in Nese"
+  page-range: 389 – 403
   parent: 
     title: Oceanic Linguistics
     volume: 44
     serial-number: 2
-    page-range: 389 – 403
     
 aust1307_19:
   type: web
@@ -191,11 +191,11 @@ aust1307_22:
   author: Blevins, Juliette
   date: 2007
   title: "A Long Lost Sister of Proto-Austronesian? Proto-Ongan, Mother of Jarawa and Onge of the Andaman Islands"
+  page-range: 154 – 198
   parent:
     title: Oceanic Linguistics
     volume: 46
     serial-number: 1
-    page-range: 154 – 198
     
 aust1307_23:
   type: article
