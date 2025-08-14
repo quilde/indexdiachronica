@@ -60,8 +60,6 @@ ty = []
 
 ## What is it?
 
-![Index Diachronica flyer](publicity/flyer.PNG)
-
 The Index Diachronica Database Project aims to convert the Index Diachronica, a collection of historical sound changes, into a text-based
 database and mantain and solidify the dataset.
 
@@ -75,7 +73,7 @@ However there has been no activity on the project since 8 years. So I sneakily d
 ## Roadmap
 - July: release v0.1.0 
 - till September: decide on format 
-- currently: readd sources, make families Glottolog-compliant
+- readd sources, make families Glottolog-compliant
 - after that: start checking the rules, fix broken stuff and search new sound changes
  
 ## Notes
